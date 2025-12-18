@@ -1,0 +1,128 @@
+{
+  "document": {
+    "title": "Causal Sovereignty: Governing Irreversibility in Biological Systems",
+    "subtitle": "A Framework for Ethical AI-Assisted Intervention in Complex Adaptive Systems",
+    "version": "1.0",
+    "date": "December 2025",
+    "classification": "PUBLIC"
+  },
+  "nomenclature": {
+    "TIC": {
+      "full_name": "Threshold-Induced Cascade",
+      "domain": "Metabolic Accumulation Boundary",
+      "abbrev": "MAB",
+      "description": "The biological threshold at which accumulated metabolic stress initiates cascade propagation across interconnected systems."
+    },
+    "ASD": {
+      "full_name": "Adaptive System Drift",
+      "domain": "Homeostatic Displacement Zone",
+      "abbrev": "HDZ",
+      "description": "Progressive deviation from homeostatic equilibrium as compensatory mechanisms become insufficient to maintain system balance."
+    },
+    "SID": {
+      "full_name": "Systemic Identity Dissolution",
+      "domain": "Functional Coherence Boundary",
+      "abbrev": "FCB",
+      "description": "The transition point where system-level identity markers lose coherent expression, indicating fundamental organizational compromise."
+    },
+    "RTD": {
+      "full_name": "Recovery Threshold Dissolution",
+      "domain": "Reversibility Horizon",
+      "abbrev": "RVH",
+      "description": "The critical boundary beyond which autonomous recovery mechanisms can no longer restore prior system states."
+    },
+    "CBD": {
+      "full_name": "Classification Boundary Domain",
+      "domain": "Terminal Classification Zone",
+      "abbrev": "TCZ",
+      "description": "The observational domain where biological systems transition beyond modeling relevance into pure classification states."
+    }
+  },
+  "framework": {
+    "name": "Causal Governance Framework",
+    "purpose": "Safety spine for irreversibility detection and intervention governance",
+    "principles": [
+      "Deterministic cascade modeling",
+      "Point-of-no-return detection",
+      "Intervention window calculation",
+      "Recovery pathway optimization",
+      "Ethical boundary enforcement"
+    ],
+    "modes": {
+      "operational": "Active intervention guidance permitted within recovery windows",
+      "witness": "Observation and classification only; intervention guidance suspended"
+    }
+  },
+  "principles": [
+    {
+      "id": "GP-1",
+      "name": "Cascade Predictability",
+      "principle": "Biological cascade propagation follows structured rules that can be modeled and predicted given sufficient state information."
+    },
+    {
+      "id": "GP-2",
+      "name": "Irreversibility Detection",
+      "principle": "Point-of-no-return thresholds exist within biological systems and can be identified through multi-domain state analysis."
+    },
+    {
+      "id": "GP-3",
+      "name": "Intervention Windows",
+      "principle": "Effective intervention requires action within calculable temporal windows before irreversibility thresholds are crossed."
+    },
+    {
+      "id": "GP-4",
+      "name": "Recovery Pathway Evaluation",
+      "principle": "Until irreversibility is reached, one or more recovery pathways exist that can be evaluated for efficacy and safety."
+    },
+    {
+      "id": "GP-5",
+      "name": "Ethical Boundaries",
+      "principle": "Beyond certain thresholds, systems must transition from intervention guidance to observation-only modes."
+    },
+    {
+      "id": "GP-6",
+      "name": "Audit Completeness",
+      "principle": "All state transitions and intervention recommendations must maintain complete audit trails for governance review."
+    },
+    {
+      "id": "GP-7",
+      "name": "Safety Override Authority",
+      "principle": "Clinical safety considerations maintain veto authority over all system recommendations."
+    }
+  ],
+  "domains": [
+    {
+      "id": 1,
+      "code": "MAB",
+      "name": "Metabolic Accumulation Boundary",
+      "mode": "operational"
+    },
+    {
+      "id": 2,
+      "code": "HDZ",
+      "name": "Homeostatic Displacement Zone",
+      "mode": "operational"
+    },
+    {
+      "id": 3,
+      "code": "FCB",
+      "name": "Functional Coherence Boundary",
+      "mode": "operational"
+    },
+    {
+      "id": 4,
+      "code": "RVH",
+      "name": "Reversibility Horizon",
+      "mode": "operational_constrained"
+    },
+    {
+      "id": 5,
+      "code": "TCZ",
+      "name": "Terminal Classification Zone",
+      "mode": "witness"
+    }
+  ],
+  "sections": 7,
+  "generated": "2025-12-18T20:17:54.676975",
+  "leakage_check": "PASSED"
+}

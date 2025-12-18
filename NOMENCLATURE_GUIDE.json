@@ -1,0 +1,19 @@
+{
+  "title": "Publication Nomenclature Guide",
+  "purpose": "Mapping between public and internal terminology",
+  "warning": "Internal names must NEVER appear in public documents",
+  "public_codes": {
+    "TIC-5": "Threshold-Induced Cascade (Domain: MAB)",
+    "ASD-6": "Adaptive System Drift (Domain: HDZ)",
+    "SID-7": "Systemic Identity Dissolution (Domain: FCB)",
+    "RTD-8": "Recovery Threshold Dissolution (Domain: RVH)",
+    "CBD-9": "Classification Boundary Domain (Domain: TCZ)"
+  },
+  "forbidden_in_public": [
+    "Any reference to H5, H6, H7, H8, H9",
+    "Any reference to internal file names",
+    "Any reference to schema versions",
+    "Any reference to target counts",
+    "Any reference to bit encodings"
+  ]
+}
